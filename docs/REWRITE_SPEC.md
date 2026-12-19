@@ -39,7 +39,7 @@ This spec covers the behaviour of the React/Capacitor version (v0.3.0) that the 
 - Each frame a tile moves down by `speed × tempo × ts`.
 
 **When a tile reaches the bottom**
-- A tile that reaches `viewportHeight − 110` becomes **stuck**: y is clamped there and the mood is set to "encourage" for 2000 ms.
+- A tile that reaches `viewportHeight − 145` becomes **stuck**: y is clamped there and the mood is set to "encourage" for 2000 ms.
 - While any tile is stuck, everything rewinds upward until the stuck tile reaches `centerY = max(160, viewportHeight × 0.44)`.
   - The rewind step is `max(0.65, diff × 0.08) × ts`.
   - Once it gets there, everything holds still and nothing spawns.

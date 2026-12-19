@@ -15,7 +15,8 @@ const TEMPO_MAX := 2.4
 const TEMPO_DECAY := 0.015
 const LANES := 4
 const FIRST_GAP := 240.0
-const BOTTOM_MARGIN := 110.0
+## Tallest tile plus its shadow, so a waiting tile is never cut off at the bottom edge.
+const BOTTOM_MARGIN := 145.0
 const CENTER_MIN := 160.0
 const CENTER_FRACTION := 0.44
 const REWIND_MIN := 0.65
