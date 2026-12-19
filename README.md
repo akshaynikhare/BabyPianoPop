@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.svg" width="180" alt="Baby Piano Pop icon: a pink jelly bear behind rainbow piano keys"></p>
+
 # Baby Piano Pop
 
 An ad-free, offline toddler game (6 months – 3 years). Candy tiles fall gently; each tap pops one with a chime and speaks the letter, number or shape. Tiles never go anywhere bad: if one reaches the bottom it waits, glowing, for the child to tap it. Every three pops earns three stars and a new pastel colour.
