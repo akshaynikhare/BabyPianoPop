@@ -150,7 +150,7 @@ func test_unit_scales_distances() -> void:
 	r.gap = 99999.0
 	r.step(NOW, 16.67)
 	check_near(t.y, 300.0 + 0.85 * 2.0, 0.001, "speed scales with unit")
-	check_near(r.bottom_y(), 1830.0 - 220.0, 0.001, "bottom margin scales")
+	check_near(r.bottom_y(), 1830.0 - 290.0, 0.001, "bottom margin scales")
 
 
 func test_tempo_decays_after_idle() -> void:
@@ -185,7 +185,7 @@ func test_tile_sticks_at_bottom_threshold() -> void:
 	t.y = r.bottom_y() + 3.0
 	var flags := r.step(NOW, 16.67)
 	check(t.stuck, "stuck")
-	check_near(t.y, 800.0 - 110.0, 0.0001, "clamped to height - 110")
+	check_near(t.y, 800.0 - 145.0, 0.0001, "clamped to height - 145")
 	check(flags & TileRules.STEP_STUCK != 0, "stuck flag")
 
 
